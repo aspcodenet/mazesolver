@@ -80,8 +80,13 @@ class PathFinder {
 };
 
 
+int hej(){
+
+}
+
 
 int main(){
+  hej();
     std::vector<std::vector<int>> maze = {
         {0, 1, 0, 0, 0, 1},
         {0, 1, 1, 1, 0, 0},
